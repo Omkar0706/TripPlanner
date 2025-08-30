@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/build
+/dist
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Cache directories
+.cache/
+.next/
+.nuxt/
+.tmp/
+
+# Local files
+*.local
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Python (if using Python backend)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env/
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+logs/
+*.log
